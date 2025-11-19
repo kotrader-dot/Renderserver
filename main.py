@@ -3,7 +3,7 @@ import alpaca_trade_api as tradeapi
 
 app = FastAPI()
 
-API_KEY = "PKVIQ72MKBHCCC4OT5HBLBFGVC"
+API_KEY = "PKCKVHXSRJPZDSMM7MIUEZOMWJ"
 SECRET_KEY = "d6fKqWioRZG74EMZkjEbmLHMJwCjrzDyPUaExsi4K7h"
 BASE_URL = "https://paper-api.alpaca.markets"
 
